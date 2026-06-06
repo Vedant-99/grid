@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    background-color:black;
+    width: 100%;
+    padding: 40px;
+}
+.main-container{
+    height: 100%;
+    width:100%;
+    background-color:cornsilk;
+    border: 10px solid;
+    border-color: yellowgreen;
+}
+.i{
+    display: grid;
+    grid-template-columns: 300px 300px 300px;
+    grid-template-rows: 500px;
+    gap: 20px;
+    justify-content: center;
+}
+.items{
+    background-color:darkred;
+    font-size: 30px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
